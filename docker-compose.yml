@@ -14,7 +14,7 @@ services:
       - "mongodb_config:/data/configdb"  
   
   opensearch:
-    image: opensearchproject/opensearch:3.7.0
+    image: opensearchproject/opensearch:3.10.1
     container_name: opensearch
     hostname: opensearch
     volumes:
